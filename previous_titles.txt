@@ -5638,3 +5638,6 @@ TyxonQ: A Workflow Layer for Quantum Computing in Chemistry
 Quantum theory of a three-photon Kerr parametric oscillator: from exact solution to the Kerr-cat qutrit
 Gate-tunable spin splitting for Andreev spin qubits in Ge quantum well heterostructures
 Quartet currents in a biased three-terminal diffusive Josephson junction
+Anharmonicity and charge-noise sensitivity of Fraunhofer qubit
+Strain engineering of Andreev spin qubits in germanium
+Interaction-resilient scalable fluxonium architecture with all-microwave gates
