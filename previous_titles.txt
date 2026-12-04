@@ -5642,3 +5642,4 @@ Anharmonicity and charge-noise sensitivity of Fraunhofer qubit
 Strain engineering of Andreev spin qubits in germanium
 Interaction-resilient scalable fluxonium architecture with all-microwave gates
 Superstrong dynamics and directional emission of a giant atom in a structured bath
+Real-time detection of correlated quasiparticle-tunneling events in a multiqubit superconducting device
