@@ -5645,3 +5645,17 @@ Superstrong dynamics and directional emission of a giant atom in a structured ba
 Real-time detection of correlated quasiparticle-tunneling events in a multiqubit superconducting device
 Generalized protocol for the preparation of bright Schrödinger cat states via degenerate spontaneous parametric down-conversion with photon-number measurement
 Mitigating dynamic crosstalk with optimal control
+Action analysis of feedback-controlled quantum systems
+SNAP: a global synthesis protocol for quantum circuits
+Engineering Bright Nonclassical Steady States through Occupation-Selective Transport
+Qubit-Qumode Quantum Phase Estimation for Cavity Quantum Electrodynamics
+High-fidelity quantum gates for a hybrid atom-molecule array
+Variational quantum computation of hyperfine structure and Zeeman splitting in hydrogen and alkali atoms
+Robust spin qubit with fidelity exceeding 99.9% enabled by frequency-modulated concatenated continuous driving
+Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays
+Certifying Quantum Storage in a Target Mode under Imperfect Locality
+Magnon squeezing enabled by dynamically unstable magnon-photon interaction
+Three-Wave-Mixing Kinetic-Inductance Traveling-Wave Parametric Amplifier with Integrated Diplexers and Bias Tees
+Hybrid Quantum-Classical Combinatorial Optimization with Parameterized Distribution Evolution and Controlled Quantum Enhancement
+Universal quantum computation and error correction on a globally controlled ring
+Conditional squeezing of a mechanical oscillator approaching the quantum regime
