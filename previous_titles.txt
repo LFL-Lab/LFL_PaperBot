@@ -5659,3 +5659,5 @@ Three-Wave-Mixing Kinetic-Inductance Traveling-Wave Parametric Amplifier with In
 Hybrid Quantum-Classical Combinatorial Optimization with Parameterized Distribution Evolution and Controlled Quantum Enhancement
 Universal quantum computation and error correction on a globally controlled ring
 Conditional squeezing of a mechanical oscillator approaching the quantum regime
+Parametric-amplification-enhanced Gaussian quantum metrology in non-Markovian environments
+Generating spin-squeezed states in high-spin nuclear systems via optimized virtual phase control
