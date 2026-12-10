@@ -5661,3 +5661,6 @@ Universal quantum computation and error correction on a globally controlled ring
 Conditional squeezing of a mechanical oscillator approaching the quantum regime
 Parametric-amplification-enhanced Gaussian quantum metrology in non-Markovian environments
 Generating spin-squeezed states in high-spin nuclear systems via optimized virtual phase control
+Entanglement evolution from bosonic crosscap states
+Enhanced Josephson diode effect from spin-configuration selection mechanism
+Rabi-Meissner response of a superconducting qubit
