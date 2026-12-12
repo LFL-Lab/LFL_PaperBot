@@ -5664,3 +5664,4 @@ Generating spin-squeezed states in high-spin nuclear systems via optimized virtu
 Entanglement evolution from bosonic crosscap states
 Enhanced Josephson diode effect from spin-configuration selection mechanism
 Rabi-Meissner response of a superconducting qubit
+Engineering optomechanical squeezing driven by Laguerre-excited quantum states
