@@ -5665,3 +5665,5 @@ Entanglement evolution from bosonic crosscap states
 Enhanced Josephson diode effect from spin-configuration selection mechanism
 Rabi-Meissner response of a superconducting qubit
 Engineering optomechanical squeezing driven by Laguerre-excited quantum states
+Time-reversal selection rules for quantum error correction
+Beyond single-shot fidelity: Chernoff-based throughput optimization in superconducting-qubit readout
