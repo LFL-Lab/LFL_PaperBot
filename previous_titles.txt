@@ -5669,3 +5669,5 @@ Time-reversal selection rules for quantum error correction
 Beyond single-shot fidelity: Chernoff-based throughput optimization in superconducting-qubit readout
 Tunable, Modeless, and Hybridization-free Cross-Kerr Coupler for Miniaturized Superconducting Qubits
 Multilayer Nb/NbN and Nb/TiN three-dimensional nanobridge weak links and dc SQUIDs
+Magnon-assisted high-fidelity quantum memory for superconducting qubits using trapped-electron spins
+Analytical Fock-State Generation and Exchange using a Rabi-Driven Transmon
