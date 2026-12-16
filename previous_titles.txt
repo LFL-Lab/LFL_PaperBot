@@ -5667,3 +5667,5 @@ Rabi-Meissner response of a superconducting qubit
 Engineering optomechanical squeezing driven by Laguerre-excited quantum states
 Time-reversal selection rules for quantum error correction
 Beyond single-shot fidelity: Chernoff-based throughput optimization in superconducting-qubit readout
+Tunable, Modeless, and Hybridization-free Cross-Kerr Coupler for Miniaturized Superconducting Qubits
+Multilayer Nb/NbN and Nb/TiN three-dimensional nanobridge weak links and dc SQUIDs
