@@ -5671,3 +5671,4 @@ Tunable, Modeless, and Hybridization-free Cross-Kerr Coupler for Miniaturized Su
 Multilayer Nb/NbN and Nb/TiN three-dimensional nanobridge weak links and dc SQUIDs
 Magnon-assisted high-fidelity quantum memory for superconducting qubits using trapped-electron spins
 Analytical Fock-State Generation and Exchange using a Rabi-Driven Transmon
+Junction-intrinsic dissipation in hybrid superconductor-semiconductor gatemon qubits
