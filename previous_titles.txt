@@ -5674,3 +5674,31 @@ Analytical Fock-State Generation and Exchange using a Rabi-Driven Transmon
 Junction-intrinsic dissipation in hybrid superconductor-semiconductor gatemon qubits
 Fluxon time-delay readout of a superconducting qubit protected by a spectral gap in a Josephson transmission line
 Toward practical non-Markovianity measures: Normalization and regularization techniques
+Generalized coherent states with matrix arguments and applications in quantum information
+Nanophotonic Squeezers and High-bandwidth Photodetectors for Ultrafast Quantum Computation
+Near-Heisenberg-limited sensing with two-axis counter-twisting in a single trapped-ion qudit
+Quantum spin squeezing and signal amplification with a single spin qudit
+Joint Continuous-Discrete Variable Code for Correcting Oscillator and Qubit Errors
+Joint Classical Communication and Quantum Channel Sensing
+Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations
+Electrical stabilization of surface-induced charge noise for optically integrated quantum repeater nodes
+Unitary Designs with Optimal Non-Clifford Resources and Depth
+Entanglement window for optimally timed quantum annealing
+All-Microwave CZ Gate for Dual-Rail Cavity Qubits via a Rabi-Driven Transmon
+Performing fault-tolerant logical measurements with little to no qubit overhead via dissection
+Identifying and correcting finite-pulse-time errors in trapped-ion entangling gates via SPELL
+Single-shot universal computation with high-rate codes in the gigaquop regime
+Quantum Noise Locking an All-fiber Squeezer with a Laser Actuator
+Poisoning Across the Gap in Gap-Engineered Transmons
+Squeezed matter-wave diffraction from a correlated quantum grating
+Second-order correlations of relic gravitons via parametric interferometry
+Engineering multi-mode ultracold bosonic squeezed states using Monte-Carlo optimization
+Resource-Efficient Quantum-Enhanced Compressive Imaging
+Detecting topology via edge-state pure thermalization and bulk spectral flow
+Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes
+Flexible quantum error correction in silicon
+An exponential gap in fixed-block estimates of quantum capacity
+All-microwave reset of fixed-frequency transmon qubits by resolved cavity-sideband cooling
+Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems
+Low-overhead fermionic fault-tolerant quantum computation
+Mechanical quantum memory: Acoustic engineering perspectives and metamaterial strategies
