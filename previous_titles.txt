@@ -5705,3 +5705,4 @@ Mechanical quantum memory: Acoustic engineering perspectives and metamaterial st
 Non-Clifford crosstalk noise in surface codes using hybrid stabilizer-tensor network methods
 Simple analytical flux-tuned i<span class="sc">swap</span> pulses for leakage suppression
 Bright intensity-squeezed quantum light from perovskite quantum dots at room temperature
+Evolution-level quantum optimal control with physics-informed neural networks
