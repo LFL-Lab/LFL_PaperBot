@@ -5709,3 +5709,4 @@ Evolution-level quantum optimal control with physics-informed neural networks
 Coherence degradation of a superconducting qubit induced by sustained drive via photonic link
 High-order matching network for broadband parametric amplifiers with impedance mismatch tolerance
 Splashing velocity of a viscous liquid squeezed between two parallel disks
+Three-dimensional integration of a hybrid-circuit-quantum-electrodynamics quantum dot device for fast gate-based charge dispersive readout and coherent spin-photon coupling
